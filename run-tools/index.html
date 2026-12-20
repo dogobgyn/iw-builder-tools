@@ -1,0 +1,19 @@
+﻿<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Run tools · Infinite Worlds</title>
+<style>
+*{box-sizing:border-box}body{background:#101e27;color:#ecf5f4;font:17px/1.55 system-ui;margin:auto;max-width:980px;padding:5vw 24px}a{color:#97ecd2;text-underline-offset:4px}h1{font-size:clamp(40px,7vw,76px);letter-spacing:-.05em;line-height:1.05;margin:.45em 0}h2{font-size:23px;margin:0}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px;margin:32px 0}section a{padding:22px;border:1px solid #41606a;border-radius:15px;background:#192f3b;text-decoration:none}section a:hover,section a:focus-visible{border-color:#97ecd2}section p{color:#e3eced;margin-bottom:0}small{color:#abc2cb;letter-spacing:.12em}footer{border-top:1px solid #41606a;padding-top:18px;margin-top:32px}nav{display:flex;flex-wrap:wrap;gap:16px}
+</style>
+<nav><a href="../index.html">← Authoring kit</a></nav>
+<h1>Run tools</h1>
+<p>Save a playthrough, inspect a scene or trace the cost of a turn. Choose an installer and drag its bookmark to your bookmarks bar.</p>
+<section>
+<a href="Run-Archive.html"><small>01 / FULL RUN</small><h2>Run Archive ↗</h2><p>Story, trackers, evaluations, image details and optional credit breakdowns. Start on the latest turn.</p></a>
+<a href="Install.html"><small>02 / ART</small><h2>Illustration prompts ↗</h2><p>Inspect one image or collect consecutive numbered prompts for comparison.</p></a>
+<a href="../cost/index.html"><small>03 / CREDITS</small><h2>Cost history ↗</h2><p>Export per-turn costs by category without collecting story text.</p></a>
+</section>
+<h2>Read offline</h2>
+<p>Save JSON from Run Archive. In the downloaded repository, drop it onto <b>run-tools/Make-Offline.cmd</b> on Windows with Python 3 installed. On any platform, run <code>python archive.py "run.json" --offline</code> from the run-tools folder.</p>
+<p>Keep archives private. They can include hidden story details. Offline conversion requests linked images from IW storage.</p>
+<footer><nav><a href="../playthrough/index.html">Playthrough stats</a><a href="../debug/index.html">Debug exporter</a><a href="../checker/index.html">Validator</a><a href="../script/index.html">Builder toolkit</a><a href="../stats/index.html">Stats</a></nav></footer>
+</html>

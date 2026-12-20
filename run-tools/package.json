@@ -1,0 +1,8 @@
+{
+  "name": "iw-run-tools",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {"test": "node test.cjs && node --check run-exporter.js && node --check collect.cjs"},
+  "dependencies": {"chrome-devtools-mcp": "1.16.0"}
+}

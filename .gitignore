@@ -1,3 +1,16 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Local collections and optional dependencies
+node_modules/
+runs/
+IW-run-*
+*-offline.json
+run-tools/*.json
+!run-tools/package.json
+!run-tools/package-lock.json
+run-tools/*.csv
+run-tools/*.webp
+.env
+.env.*

@@ -137,6 +137,7 @@ PAGE = """<!doctype html>
       <a href="chat/">Plain-text prompt</a>
       <a href="full-package.zip">Download ZIP package</a>
       <a href="checker/">Validator</a>
+      <a href="extras/">Extras</a>
       <a href="llms.txt">File index</a>
       <a href="https://github.com/IW-Builder/IW-Builder.github.io/tree/main">
         README and browse files

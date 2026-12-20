@@ -51,7 +51,7 @@ li::marker{color:var(--accent);font-weight:700}
 <main>
   <header style="display:grid;gap:10px">
     <h1>Dre's Toolkit Script</h1>
-    <p class="lede">Editor drag and drop, image tweaks, keyboard control, record offered player actions, <a href="../debug/" style="color:var(--accent)">debug</a> and <a href="../cost/" style="color:var(--accent)">cost</a> exporters, all on a small button. Works on infiniteworlds.app and beta interface.</p>
+    <p class="lede">Editor drag and drop, image tweaks, keyboard control, record offered player actions, <a href="../debug/" style="color:var(--accent)">debug</a> and <a href="../cost/" style="color:var(--accent)">cost</a> exporters, optional IW light mode, all on a small button.</p>
   </header>
 
   <section class="install" aria-labelledby="install-h">
@@ -65,11 +65,13 @@ li::marker{color:var(--accent);font-weight:700}
     <h2 id="use-h">What it does</h2>
     <p>Click <strong>IW</strong> at the bottom left of any page for the panel. Each feature has a switch, saved locally.</p>
     <div class="files">
+      <strong>Override Display Mode</strong><span>Off by default. Light, Dim or High Contrast colors on every page, or Inverted (the whole page flipped, for anything the themes miss). Pictures and videos keep their real colors.</span>
       <strong>Reading layout</strong><span>Picture and video fit the screen; wider page, dialogs, Illustration details.</span>
       <strong>Text size</strong><span>Normal, Large or Larger story text, from the panel.</span>
       <strong>Picture size</strong><span>Drag the corner at the bottom right of the turn's picture to make it smaller; double-click it, or press Full size in the panel, to go back.</span>
       <strong>Picture follows the text</strong><span>The picture moves down as you scroll without pushing the page footer.</span>
       <strong>Keyboard shortcuts</strong><span><code>1</code>-<code>3</code> action, <code>4</code> action box, <code>5</code> storyteller box, <code>a</code>/<code>s</code> previous/next image, <code>e</code> image instructions, <code>g</code> generate image, <code>Esc</code> close dialog or text box. Disabled in text box.</span>
+      <strong>Enter to submit</strong><span>On: Enter sends the turn from the action box and the storyteller box alike (Shift+Enter for a new line). Off: Enter is a new line in both.</span>
       <strong>Always show secret info</strong><span>Auto reveal secret information every turn (Storyteller mode).</span>
       <strong>Close the Discord popup</strong><span>Auto close Discord nag notifaction.</span>
       <strong>Record offered options</strong><span>The three actions suggested each turn aren't saved, this keeps a running log. <strong>Options (n)</strong> downloads them as JSON, <strong>Clear</strong> empties the log.</span>
@@ -81,8 +83,8 @@ li::marker{color:var(--accent);font-weight:700}
   </section>
 
   <section class="note" aria-label="Notes">
-    <p>Read only, except: reading tweaks press IW's buttons (Reveal secret information, close Discord popup, keys you press), recorder reads the page, and exporters send IW the same requests its buttons do. Options recorder is per site; standard and beta interfaces keep separate logs.</p>
-    <p>Credits: reading layout, picture positioning, keyboard shortcuts and Discord closer adapted from "Infinite Worlds tweaks" by HiEv (MIT License); auto show secret info and wider page and dialogs reimplemented from "Thug's IW Display Tweaks" by Thug. MIT License. Source: <a href="https://github.com/IW-Builder/IW-Builder.github.io/tree/main/script" style="color:var(--accent)">script/</a>.</p>
+    <p>Read only, except: reading tweaks press IW's buttons (Reveal secret information, close Discord popup, keys you press), recorder reads the page, and exporters send IW the same requests its buttons do.</p>
+    <p>Credits: reading layout, picture positioning, keyboard shortcuts and Discord closer adapted from "Infinite Worlds tweaks" by HiEv (MIT License); auto show secret info and wider page and dialogs reimplemented from "Thug's IW Display Tweaks" by Thug; Light, Dim and High Contrast display modes by ReggieDeane. MIT License. Source: <a href="https://github.com/IW-Builder/IW-Builder.github.io/tree/main/script" style="color:var(--accent)">script/</a>.</p>
     <p>Discord: <strong>OnlyMurdersSometimes</strong>, IW: <strong>UhhWheresDre</strong></p>
   </section>
 </main>

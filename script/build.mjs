@@ -10,7 +10,7 @@ const SOURCES = ['script/src/toolkit.js', 'script/build.mjs', 'debug/IW-Debug-Ex
 const OUT = 'script/IW-Builder-Toolkit.user.js';
 const URL = 'https://iw-builder.github.io/' + OUT;
 
-const VERSION = '1.3.0';
+const VERSION = '1.6.1';
 
 let updated = '';
 try { updated = execFileSync('git', ['log', '-1', '--format=%cd', '--date=format-local:%Y-%m-%d %H:%M', '--', ...SOURCES], {encoding: 'utf8', env: {...process.env, TZ: 'UTC'}}).trim(); } catch { /* not a git checkout */ }
@@ -29,7 +29,7 @@ const out = `// ==UserScript==
 // @name         IW-Builder Toolkit
 // @namespace    https://iw-builder.github.io/
 // @version      ${version}
-// @description  Infinite Worlds reading tweaks (picture beside the text, wider page, keyboard shortcuts, secret info always shown, Discord popup closed), a recorder for each turn's offered options, and the IW-Builder debug and cost exporters. Every feature can be switched off from the IW button. Reading tweaks adapted from "Infinite Worlds tweaks" by HiEv and "Thug's IW Display Tweaks" by Thug.
+// @description  Infinite Worlds reading tweaks (optional display modes: Light, Dim, High Contrast, Inverted; picture beside the text, wider page, keyboard shortcuts, secret info always shown, Discord popup closed), a recorder for each turn's offered options, and the IW-Builder debug and cost exporters. Every feature can be switched off from the IW button. Reading tweaks adapted from "Infinite Worlds tweaks" by HiEv and "Thug's IW Display Tweaks" by Thug.
 // @author       UhhWeForgotDre
 // @license      MIT
 // @match        https://infiniteworlds.app/*
@@ -48,7 +48,8 @@ const out = `// ==UserScript==
  *
  * Credits: the reading layout, picture positioning, keyboard shortcuts and Discord-popup closer are adapted
  * from "Infinite Worlds tweaks" by HiEv (MIT License, below). Always showing secret info and the wider page
- * and dialogs are reimplemented from "Thug's IW Display Tweaks" by Thug.
+ * and dialogs are reimplemented from "Thug's IW Display Tweaks" by Thug. The Light, Dim and High Contrast display
+ * modes are by ReggieDeane.
  *
  * MIT License
  *

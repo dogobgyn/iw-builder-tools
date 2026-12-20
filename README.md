@@ -80,6 +80,7 @@ These are reading selections, not mandatory extra downloads. The AI can request 
 | [library/](https://github.com/IW-Builder/IW-Builder.github.io/tree/main/library) | Optional additions for storytelling and continuity |
 | [tools/](https://github.com/IW-Builder/IW-Builder.github.io/tree/main/tools) | World checks, reusable-content tools and kit-building scripts |
 | [chat/](https://github.com/IW-Builder/IW-Builder.github.io/tree/main/chat) | Combined text files to attach to your chat |
+| [extras/](https://iw-builder.github.io/extras/) | One page listing every standalone page, bookmarklet and script below |
 | [checker/](https://iw-builder.github.io/checker/) | Browser validator, no Python needed |
 | [cost/](https://iw-builder.github.io/cost/) | Bookmarklet that downloads your IW credit history with every turn's cost breakdown (IW's own download has totals only) |
 | [script/](https://iw-builder.github.io/script/) | Userscript (Tampermonkey, Violentmonkey) with reading tweaks, an offered-options recorder and the debug and cost exporters on one panel |

@@ -1,6 +1,6 @@
 {
   "algorithm": "sha256",
-  "generatedAt": "2026-12-08T23:10:49+00:00",
+  "generatedAt": "2026-12-18T17:55:04+00:00",
   "files": [
     {
       "path": "Authoring-Prompt.md",
@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 11879,
-      "sha256": "442d17ff67262e71b7a290b2dd58c84ea343db2bae179106fc06123c6dd91601"
+      "bytes": 12002,
+      "sha256": "466b2119d9b50d301cf5a20a29612d9d8fb1c7810d7cb8228e0e237fc9c31786"
     },
     {
       "path": "World-Template.json",
@@ -459,8 +459,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 23375,
-      "sha256": "3f2c21d823f1119ce3a27c5599b23378de3c6ed379e64d0237c61bebe389bc28"
+      "bytes": 23410,
+      "sha256": "6fc8b7ff8be61efc53b76fd7e705bf3a1f086cf3f20f19e45e9421f07bc99a4e"
     },
     {
       "path": "library/Integration.md",
@@ -609,8 +609,8 @@
     },
     {
       "path": "tools/build_distribution.py",
-      "bytes": 32972,
-      "sha256": "d9701c713151cd0e68b48f9b60cd1c1174d46b99e1906f9ba62810fd1350a724"
+      "bytes": 33007,
+      "sha256": "35bae2261c9ee3118ebca84b4fb9126f106eb6a132949ca173b72db5bb58c3dc"
     },
     {
       "path": "tools/check_package.py",
